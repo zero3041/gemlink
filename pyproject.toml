@@ -7,6 +7,7 @@ name = "jiofarm"
 version = "2.0.0"
 description = "Jio Google AI Pro Hunter — panen link redeem Gemini Pro"
 requires-python = ">=3.9"
+authors = [{ name = "zero3041" }]
 dependencies = [
     "requests>=2.31.0",
     "python-dotenv>=1.0.0",

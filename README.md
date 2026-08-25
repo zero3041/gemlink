@@ -6,6 +6,8 @@
 
 *Panen link redeem Google AI Pro dari Jio selfcare secara otomatis*
 
+*By [zero3041](https://github.com/zero3041)*
+
 [![Python](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Rich](https://img.shields.io/badge/terminal-rich-purple.svg)](https://github.com/Textualize/rich)
@@ -166,7 +168,7 @@ Lalu daftarin di factory function di `hunter.py`. Method-method ini mengikuti Pr
 ### 1. Clone / Download
 
 ```bash
-git clone https://github.com/hirotomasato/jiofarm.git
+git clone https://github.com/zero3041/gemlink.git
 cd jiofarm
 ```
 
